@@ -1,0 +1,9 @@
+PyQt5>=5.15.0
+PyQtWebEngine>=5.15.0
+matplotlib>=3.3.0
+pandas>=1.1.0
+folium>=0.12.0
+fpdf>=1.7.2
+mplcursors>=0.4
+pyserial>=3.4
+requests>=2.24.0

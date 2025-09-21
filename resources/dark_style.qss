@@ -1,0 +1,118 @@
+/* resources/dark_style.qss */
+
+/* Base window background */
+QWidget {
+    background-color: #2b2b2b;
+    color: #dddddd;
+    font-family: “Segoe UI”, sans-serif;
+    font-size: 12px;
+}
+
+/* Main window title bar */
+QMainWindow {
+    background-color: #2b2b2b;
+}
+
+/* Tabs */
+QTabWidget::pane {
+    border: 1px solid #444;
+    background: #2b2b2b;
+}
+QTabBar::tab {
+    background: #3c3f41;
+    color: #bbbbbb;
+    padding: 8px;
+    border: 1px solid #444;
+    border-bottom: none;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+}
+QTabBar::tab:selected {
+    background: #2b2b2b;
+    color: #ffffff;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #3c3f41;
+    border: 1px solid #5c5c5c;
+    border-radius: 4px;
+    padding: 6px 12px;
+}
+QPushButton:hover {
+    background-color: #505354;
+}
+QPushButton:pressed {
+    background-color: #2b2b2b;
+}
+
+/* Inputs */
+QLineEdit, QTextEdit, QPlainTextEdit, QComboBox, QSpinBox {
+    background-color: #3c3f41;
+    border: 1px solid #5c5c5c;
+    border-radius: 2px;
+    padding: 4px;
+    selection-background-color: #4a90e2;
+    selection-color: #ffffff;
+}
+
+/* Tables */
+QTableView {
+    gridline-color: #444;
+    background-color: #2b2b2b;
+    alternate-background-color: #313335;
+}
+QHeaderView::section {
+    background-color: #3c3f41;
+    padding: 4px;
+    border: 1px solid #444;
+}
+
+/* Sliders & Dials */
+QSlider::groove:horizontal {
+    border: 1px solid #444;
+    height: 6px;
+    background: #3c3f41;
+    margin: 2px 0;
+}
+QSlider::handle:horizontal {
+    background: #5c5c5c;
+    width: 12px;
+    margin: -2px;
+    border-radius: 6px;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    background: #2b2b2b;
+    width: 12px;
+    margin: 0px;
+}
+QScrollBar::handle:vertical {
+    background: #5c5c5c;
+    min-height: 20px;
+    border-radius: 6px;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+/* Progress Bars / Gauges */
+QProgressBar {
+    background-color: #3c3f41;
+    border: 1px solid #444;
+    border-radius: 4px;
+    text-align: center;
+}
+QProgressBar::chunk {
+    background-color: #4a90e2;
+    width: 10px;
+}
+
+/* Tooltips */
+QToolTip {
+    background-color: #353535;
+    color: #ffffff;
+    border: 1px solid #5c5c5c;
+    padding: 4px;
+}
